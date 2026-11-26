@@ -1,41 +1,42 @@
 @prefix schema: <http://schema.org/> .
-@prefix pav: <http://purl.org/pav/> .
-@prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix org: <http://www.w3.org/ns/org#> .
-@prefix xls2rdf: <https://xls2rdf.sparna.fr/vocabulary#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix skosthes: <http://purl.org/iso25964/skos-thes#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix iop: <https://w3id.org/iadopt/ont/> .
-@prefix ACTRIS_ctrl_lists: <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
 @prefix qb: <http://purl.org/linked-data/cube#> .
-@prefix ACTRIS_vocab: <https://vocabulary.actris.nilu.no/actris_vocab/> .
+@prefix ACTRIS_vocab: <https://dev-voc.actris.nilu.no/actris_vocab/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix doap: <http://usefulinc.com/ns/doap#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix euvoc: <http://publications.europa.eu/ontology/euvoc#> .
+@prefix shui: <http://www.w3.org/ns/shacl-ui#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix xls2rdf: <https://xls2rdf.sparna.fr/vocabulary#> .
+@prefix ACTRIS_ctrl_lists: <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix skosxl: <http://www.w3.org/2008/05/skos-xl#> .
 
-<https://vocabulary.actris.nilu.no/actris_controlled_lists/> skos:prefLabel "ACTRIS Controlled Lists"@en;
-  dct:title "ACTRIS Controlled Lists"@en;
-  dct:description "Lists of controlled terms used in ACTRIS"@en;
+<https://dev-voc.actris.nilu.no/actris_controlled_lists/> skos:prefLabel "ACTRIS Controlled Lists";
+  dct:title "ACTRIS Controlled Lists";
+  dct:description "Lists of controlled terms used in ACTRIS";
   dct:creator <https://orcid.org/0000-0002-3380-3470/>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813/>;
   dc:license <https://creativecommons.org/publicdomain/zero/1.0/>;
-  pav:createdOn "2022-12-16T16:40:00+01:00"@en;
-  pav:lastUpdatedOn "2026-09-015T15:50:00+02:00"@en;
-  pav:version "1.1.2"@en .
+  pav:createdOn "2022-12-16T16:40:00+01:00";
+  pav:lastUpdatedOn "2026-11-26T09:53:00+01:00";
+  pav:version "1.1.4" .
 
 ACTRIS_ctrl_lists:level a skos:Concept;
   skos:prefLabel "level"@en;
-  skos:altLabel "hierarchyLevel"@en;
+  skos:altLabel "hierarchyLevel";
   skos:definition "Taken from ISO19115, and used to conform with WIS metadata standard and profile. ISO 19115 defines a det of hierarchy levels of metadata, where most metadata are defined on higher levels, and only modifications are done at lower levels. Definitions for individual level concepts can’t be given since the definitions in ISO 19115 don’t give useful additional information."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
@@ -178,390 +179,383 @@ ACTRIS_ctrl_lists:series a skos:Concept;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:service a skos:Concept;
-  skos:prefLabel "service"@en;
+ACTRIS_ctrl_lists:service skos:prefLabel "service"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:software a skos:Concept;
-  skos:prefLabel "software"@en;
+ACTRIS_ctrl_lists:software skos:prefLabel "software"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:tile a skos:Concept;
-  skos:prefLabel "tile"@en;
+ACTRIS_ctrl_lists:tile skos:prefLabel "tile"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:userroles a skos:Concept;
-  skos:prefLabel "user roles"@en;
-  skos:altLabel "UserRoles"@en;
+ACTRIS_ctrl_lists:userroles skos:prefLabel "user roles"@en;
+  skos:altLabel "UserRoles";
   skos:definition "Function performed by the responsible party."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:author a skos:Concept;
-  skos:prefLabel "author"@en;
+ACTRIS_ctrl_lists:author skos:prefLabel "author"@en;
   skos:definition "The individual or organization whose name should appear first in the citation for the resource (for names that come after the first use co-author). While it is possible to have an author and principle investigator be the same individual or organization, author is not the same as nor synonymous with principle investigator. Applicable mainly to documents, reports, memos, etc."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:custodian a skos:Concept;
-  skos:prefLabel "custodian"@en;
+ACTRIS_ctrl_lists:custodian skos:prefLabel "custodian"@en;
   skos:definition "The individual or organization that has accountability and responsibility for the data and ensures appropriate care and maintenance of the resource."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:distributor a skos:Concept;
-  skos:prefLabel "distributor"@en;
+ACTRIS_ctrl_lists:distributor skos:prefLabel "distributor"@en;
   skos:definition "The organization that is responsible for providing the PARR required access to the data."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:originator a skos:Concept;
-  skos:prefLabel "originator"@en;
+ACTRIS_ctrl_lists:originator skos:prefLabel "originator"@en;
   skos:definition "The name of the individual or organization who is responsible for the data at the point when the data was first created. Applicable for data sets that are an aggregation of two or more data sets or if the data set is the first instance of the signal having been converted into data."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:owner a skos:Concept;
-  skos:prefLabel "owner"@en;
+ACTRIS_ctrl_lists:owner skos:prefLabel "owner"@en;
   skos:definition "The individual or organization that has ownership of the resource."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:pointOfContact a skos:Concept;
-  skos:prefLabel "pointOfContact"@en;
+ACTRIS_ctrl_lists:pointOfContact skos:prefLabel "pointOfContact"@en;
   skos:definition "The individual or organization who is responsible for the initial triage of and answering questions related to the resource."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:principalInvestigator a skos:Concept;
-  skos:prefLabel "principalInvestigator"@en;
+ACTRIS_ctrl_lists:principalInvestigator skos:prefLabel "principalInvestigator"@en;
   skos:definition "The individual or individuals who are the lead researchers for a grant (i.e. head of the laboratory, research group leader, etc.). If there are co-principal investigators then this field will repeat for each principle investigator. While it is possible to have a principal investigator and author be the same individual or organization, principal investigator is not the same nor synonymous with author."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:processor a skos:Concept;
-  skos:prefLabel "processor"@en;
+ACTRIS_ctrl_lists:processor skos:prefLabel "processor"@en;
   skos:definition "The name of the individual or organization who has processed the data in a manner such that the resource has been modified."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:publisher a skos:Concept;
-  skos:prefLabel "publisher"@en;
+ACTRIS_ctrl_lists:publisher skos:prefLabel "publisher"@en;
   skos:definition "The individual or organization who prepares and issues the resource."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:resourceProvider a skos:Concept;
-  skos:prefLabel "resourceProvider"@en;
+ACTRIS_ctrl_lists:resourceProvider skos:prefLabel "resourceProvider"@en;
   skos:definition "The individual or organization that supplies or allocates the resource for another entity."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:user a skos:Concept;
-  skos:prefLabel "user"@en;
+ACTRIS_ctrl_lists:user skos:prefLabel "user"@en;
   skos:definition "The individuals or organizations who are the intended consumers of the resource."@en;
   skos:broader ACTRIS_ctrl_lists:userroles;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:identifier a skos:Concept;
-  skos:prefLabel "identifier"@en;
+ACTRIS_ctrl_lists:identifier skos:prefLabel "identifier"@en;
   skos:definition "Identifiers used in ACTRIS."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
-ACTRIS_ctrl_lists:identifiertype a skos:Concept;
-  skos:prefLabel "identifier type"@en;
-  skos:altLabel "IdentifierTypes"@en;
+ACTRIS_ctrl_lists:identifiertype skos:prefLabel "identifier type"@en;
+  skos:altLabel "IdentifierTypes";
   skos:definition "Types of persistent identifiers used in ACTRIS."@en;
   skos:broader ACTRIS_ctrl_lists:identifier;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:DOI a skos:Concept;
-  skos:prefLabel "DOI"@en;
-  skos:altLabel "Digital Object Identifier"@en;
+ACTRIS_ctrl_lists:DOI skos:prefLabel "DOI"@en;
+  skos:altLabel "Digital Object Identifier";
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://www.doi.org/>;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:submissionDOI a skos:Concept;
-  skos:prefLabel "submission DOI"@en;
+ACTRIS_ctrl_lists:submissionDOI skos:prefLabel "submission DOI"@en;
   skos:definition "Digital object identifier for a single data delivery from an identified instrument at an identified location. Used to document data production chain (provenance)."@en;
   skos:broader ACTRIS_ctrl_lists:DOI;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0003-3587-5926> .
 
-ACTRIS_ctrl_lists:versionDOI a skos:Concept;
-  skos:prefLabel "version DOI"@en;
+ACTRIS_ctrl_lists:versionDOI skos:prefLabel "version DOI"@en;
   skos:definition "Digital object identifier for a consistent set of data submissions from an identified instrument type and model at an identified location. Consistent means connected without known ruptures, e.g. changes in operating procedures. Used to identify exact version of a data stream in an analysis."@en;
   skos:broader ACTRIS_ctrl_lists:DOI;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0003-3587-5926> .
 
-ACTRIS_ctrl_lists:conceptDOI a skos:Concept;
-  skos:prefLabel "concept DOI"@en;
+ACTRIS_ctrl_lists:conceptDOI skos:prefLabel "concept DOI"@en;
   skos:definition "Digital object identifier representing all versions of a record. Here, record means consistent set of data submissions from an identified instrument type and model at an identified location. Used to identify all previous, current, and future versions of the record."@en;
   skos:broader ACTRIS_ctrl_lists:DOI;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0003-3587-5926> .
 
-ACTRIS_ctrl_lists:collectionDOI a skos:Concept;
-  skos:prefLabel "collection DOI"@en;
+ACTRIS_ctrl_lists:collectionDOI skos:prefLabel "collection DOI"@en;
   skos:definition "Digital object identifier pointing towards an assembly of DOI identified objects of any type. Often used to identify collections of data objects analysed for a publication."@en;
   skos:broader ACTRIS_ctrl_lists:DOI;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0003-3587-5926> .
 
-ACTRIS_ctrl_lists:handle a skos:Concept;
-  skos:prefLabel "handle"@en;
+ACTRIS_ctrl_lists:handle skos:prefLabel "handle"@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://www.handle.net/>;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:ePIC a skos:Concept;
-  skos:prefLabel "ePIC"@en;
+ACTRIS_ctrl_lists:ePIC skos:prefLabel "ePIC"@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://www.pidconsortium.net/>;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:otherPID a skos:Concept;
-  skos:prefLabel "other PID"@en;
-  skos:altLabel "other persistent identifier"@en;
+ACTRIS_ctrl_lists:otherPID skos:prefLabel "other PID"@en;
+  skos:altLabel "other persistent identifier";
   skos:definition "Any non-standard type of persistent identifier."@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
-ACTRIS_ctrl_lists:ROR a skos:Concept;
-  skos:prefLabel "ROR"@en;
-  skos:altLabel "Research Organization Registry identifier"@en;
+ACTRIS_ctrl_lists:ROR skos:prefLabel "ROR"@en;
+  skos:altLabel "Research Organization Registry identifier";
   skos:definition "Research Organization Registry identifier"@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://ror.org>;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
-ACTRIS_ctrl_lists:ORCiD a skos:Concept;
-  skos:prefLabel "ORCiD"@en;
-  skos:altLabel "Open Researcher and Contributor ID"@en;
+ACTRIS_ctrl_lists:ORCiD skos:prefLabel "ORCiD"@en;
+  skos:altLabel "Open Researcher and Contributor ID";
   skos:definition "Open Researcher and Contributor ID"@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://orcid.org>;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
-ACTRIS_ctrl_lists:identifieruse a skos:Concept;
-  skos:prefLabel "identifier use"@en;
+ACTRIS_ctrl_lists:identifieruse skos:prefLabel "identifier use"@en;
   skos:definition "Uses of persistent identifiers used in ACTRIS."@en;
   skos:broader ACTRIS_ctrl_lists:identifier;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:submissionPID a skos:Concept;
-  skos:prefLabel "submission PID"@en;
+ACTRIS_ctrl_lists:submissionPID skos:prefLabel "submission PID"@en;
   skos:definition "Persistent identifier for a single data delivery from an identified instrument at an identified location. Used to document data production chain (provenance)."@en;
   skos:broader ACTRIS_ctrl_lists:identifieruse .
 
-ACTRIS_ctrl_lists:versionPID a skos:Concept;
-  skos:prefLabel "version PID"@en;
+ACTRIS_ctrl_lists:versionPID skos:prefLabel "version PID"@en;
   skos:definition "Persistent identifier for a consistent set of data submissions from an identified instrument type and model at an identified location. Consistent means connected without known ruptures, e.g. changes in operating procedures. Used to identify exact version of a data stream in an analysis."@en;
   skos:broader ACTRIS_ctrl_lists:identifieruse .
 
-ACTRIS_ctrl_lists:conceptPID a skos:Concept;
-  skos:prefLabel "concept PID"@en;
+ACTRIS_ctrl_lists:conceptPID skos:prefLabel "concept PID"@en;
   skos:definition "Persistent identifier representing all versions of a record. Here, record means consistent set of data submissions from an identified instrument type and model at an identified location. Used to identify all previous, current, and future versions of the record."@en;
   skos:broader ACTRIS_ctrl_lists:identifieruse .
 
-ACTRIS_ctrl_lists:collectionPID a skos:Concept;
-  skos:prefLabel "collection PID"@en;
+ACTRIS_ctrl_lists:collectionPID skos:prefLabel "collection PID"@en;
   skos:definition "Persistent identifier pointing towards an assembly of PID identified objects of any type. Often used to identify collections of data objects analysed for a publication."@en;
   skos:broader ACTRIS_ctrl_lists:identifieruse .
 
-ACTRIS_ctrl_lists:framework a skos:Concept;
-  skos:prefLabel "framework"@en;
-  skos:altLabel "network"@en;
+ACTRIS_ctrl_lists:framework skos:prefLabel "framework"@en;
+  skos:altLabel "network";
   skos:definition "Association of entities to which the data are associated to. May be a project, a reasearch infrastructure, a network, or similar."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
-ACTRIS_ctrl_lists:ACTRIS a skos:Concept;
-  skos:prefLabel "ACTRIS"@en;
-  skos:altLabel "European Research Infrastructure for the observation of Aerosol, Clouds, and Trace gases"@en;
-  skos:definition "ACTRIS is the European Research Infrastructure for the observation of Aerosol, Clouds, and Trace gases. ACTRIS is composed of observing stations, exploratory platforms, instruments calibration centres, and a data centre."@en;
+ACTRIS_ctrl_lists:ACTRIS skos:prefLabel "ACTRIS"@en;
+  skos:altLabel "European Research Infrastructure for the observation of Aerosol, Clouds, and Trace gases";
+  skos:definition "The Aerosol, Clouds, and Trace Gases Research Infrastructure (ACTRIS) is the pan-European Research Infrastructure (RI) that consolidates activities among European partners for observations of aerosols, clouds, and trace gases, and for understanding the related atmospheric processes, providing services to a wide range of user groups."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
-ACTRIS_ctrl_lists:AERONET a skos:Concept;
-  skos:prefLabel "AERONET"@en;
+ACTRIS_ctrl_lists:AERONET skos:prefLabel "AERONET"@en;
+  skos:definition "AERONET is a federation of ground-based remote sensing aerosol networks established by NASA and PHOTONS (PHOtométrie pour le Traitement Opérationnel de Normalisation Satellitaire; Univ. of Lille 1, CNES, and CNRS-INSU). The project has provided a long-term, continuous, and readily accessible public-domain database of aerosol optical, microphysical, and radiative properties for aerosol research and characterization, validation of satellite retrievals, and synergism with other databases."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:AMAP skos:prefLabel "AMAP"@en;
+  skos:definition "AMAP aims to provide reliable and sufficient information on the status of, and threats to, the Arctic environment, as well as scientific advice on actions to support Arctic governments. NILU hosts the official database for the reporting of observations in support of the AMAP assessments."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ARM skos:prefLabel "ARM"@en;
+  skos:definition "ARM is a DOE Office of Science user facility (one of nine), consisting of three instrumented fixed-location atmospheric observatories, as well as mobile and aerial observatories. It provides measurements from all continents and oceans, with time series spanning over 30 years. The datasets, as well as value-added products, are available to scientists and users through the ARM Data Center."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ATMO-ACCESS skos:prefLabel "ATMO-ACCESS"@en;
-  skos:altLabel "Sustainable Access to Atmospheric Research Facilities"@en;
-  skos:definition "ATMO-ACCESS is the organized response of distributed atmospheric research facilities for developing a pilot for a new model of Integrating Activities. The project will deliver a series of recommendations for establishing a comprehensive and sustainable framework for access to distributed atmospheric Research Infrastructures (RI), ensuring integrated access to and optimised use of the services they provide."@en;
+  skos:altLabel "Sustainable Access to Atmospheric Research Facilities";
+  skos:definition "ATMO-ACCESS is an EU Horizon 2020 pilot project designed to integrate and provide sustainable access to more than 50 European and global atmospheric research facilities. The project ran until 30 September 2025 and delivered a series of recommendations for establishing a comprehensive and sustainable framework for access to distributed atmospheric Research Infrastructures (RI), ensuring integrated access to and optimized use of the services they provide."@en;
+  skos:broader ACTRIS_ctrl_lists:framework;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:ATMO-SERV skos:prefLabel "ATMO-SERV"@en;
+  skos:altLabel "ATMOspheric research infrastructure SERVices for curiosity-driven research";
+  skos:definition "ATMO-SERV brings together all European atmospheric Research Infrastructures (RIs) – ACTRIS, ICOS, IAGOS, EISCAT_3D and SIOS – complemented by the ARISE and ASCENT networks, the health-focused EIRENE RI, and international access providers in South Africa, India, Lebanon, Brazil and the USA. For the first time, this unique consortium integrates the full spectrum of atmospheric observations, from the Earth’s surface to the upper atmosphere, as well as the human exposure research, addressing the intertwined challenges of climate change, air quality, extreme events and health impacts. The project provides curiosity-driven transnational and virtual access to over 90 state-of-the-art facilities and 12 digital services, with harmonised access management via the ACTRIS Service and Access Management Unit."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:AutoPollen skos:prefLabel "AutoPollen"@en;
-  skos:altLabel "EUMETNET AutoPollen programme"@en;
-  skos:definition "Automatic European pollen monitoring network, integrating developing and planned projects"@en;
+  skos:altLabel "EUMETNET AutoPollen programme";
+  skos:definition "The EUMETNET AutoPollen Programme is a European cooperative network developing automatic, real-time monitoring of atmospheric pollen and fungal spores."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:CAMP skos:prefLabel "CAMP"@en;
+  skos:definition "NILU hosts the official database for national reporting obligations under the CAMP programme. OSPAR is the mechanism through which 15 governments and the European Union cooperate to protect the marine environment of the North-East Atlantic."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:CAPMoN skos:prefLabel "CAPMoN"@en;
+  skos:definition "CAPMoN is part of the Canadian NAtChem observation network, operated by Environment and Climate Change Canada (ECCC). The network began operating in 1983 and is designed to study regional patterns and trends in atmospheric pollutants such as acid rain, smog, particulate matter, and mercury, in both air and precipitation."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:CARIBIC skos:prefLabel "CARIBIC"@en;
+  skos:definition "These are intermittent observations of atmospheric trace gases and aerosol properties onboard passenger aircraft, funded by EU-FP6 project GEOMON. The data collected through CARIBIC-GEOmon are stored in EBAS."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:CLOUDNET skos:prefLabel "CLOUDNET"@en;
+  skos:definition "Cloudnet is part of the ACTRIS research infrastructure and is developed and maintained by the Finnish Meteorological Institute (FMI). It enables continuous, standardized vertical profiling of clouds and aerosols by combining ground-based remote sensing instruments with numerical weather prediction models, using data primarily from ACTRIS stations but also from other networks such as ARM. The ACTRIS Cloudnet data portal provides data processing and curation services for ground-based cloud remote sensing measurements."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:CREATE skos:prefLabel "CREATE"@en;
+  skos:definition "A harmonized data flow between EMEP and GAW joint supersites was established through CREATE. This effort is continued through EUSAAR."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EANET skos:prefLabel "EANET"@en;
+  skos:definition "EANET is an East Asian network that observes aerosol and precipitation chemistry properties. It was established in 2001 as an intergovernmental initiative to build a common understanding of the state of acid deposition problems in East Asia, provide useful input for decision-making at various levels, and promote cooperation among countries."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EARLINET skos:prefLabel "EARLINET"@en;
+  skos:definition "EARLINET was established in 2000 to connect institutions performing lidar research across Europe. With the establishment of ACTRIS, the operational part of EARLINET moved to ACTRIS, but EARLINET remained as a network of lidar expertise and science. The new EARLINET hosts institutions performing lidar measurements, lidar development, and/or lidar research related to atmospheric aerosols and clouds."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EMEP skos:prefLabel "EMEP"@en;
-  skos:altLabel "European Monitoring and Evaluation Programme"@en;
-  skos:definition "The European Monitoring and Evaluation Programme (EMEP) is a scientifically based and policy driven programme under the Convention on Long-range Transboundary Air Pollution (CLRTAP) for int'l co-operation to solve transboundary air pollution problems."@en;
+  skos:altLabel "European Monitoring and Evaluation Programme";
+  skos:definition "NILU hosts the official database for EMEP data, which comprises the majority of data in EBAS. EMEP is a co-operative programme for monitoring and evaluating the long-range transmission of air pollutants in Europe, scientifically based and policy-driven under the Convention on Long-range Transboundary Air Pollution (CLRTAP), for international cooperation to solve transboundary air pollution problems."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EMEP_campaign skos:prefLabel "EMEP_campaign"@en;
+  skos:definition "EMEP_campaign refers to intensive campaigns performed in support of EMEP level 2 and level 3 requirements. Data availability is limited until the data have been interpreted by the participants."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EUCAARI skos:prefLabel "EUCAARI"@en;
+  skos:definition "Data were collected during the EUCAARI-funded field campaigns, which started on 01.01.2007 and ended on 31.12.2010. The project resulted in a comprehensive database including a year of observations of the physical, chemical, and optical properties of aerosol particles over Europe, comprehensive aerosol measurements in four developing countries, a database of airborne measurements of aerosols and clouds over Europe during May 2008, and modeling tools to study aerosol processes from nano to global scale and their effects on climate and air quality."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EUROCHAMP skos:prefLabel "EUROCHAMP"@en;
+  skos:definition "EUROCHAMP is an EU-funded research infrastructure designed to integrate advanced atmospheric simulation chambers into a world-class network for studying atmospheric processes."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EUSAAR skos:prefLabel "EUSAAR"@en;
-  skos:altLabel "European Supersites for Atmospheric Aerosol Research"@en;
-  skos:definition "Integration of measurements of atmospheric aerosol properties performed in a distributed network of 20 high quality European ground-based stations in support of policy issues on air quality, long-range transport of pollutants and climate change."@en;
+  skos:altLabel "European Supersites for Atmospheric Aerosol Research";
+  skos:definition "EUSAAR is an EC-FP6 infrastructure project to support the development of aerosol research undertaken at the joint EMEP/GAW supersites. NILU has been heavily involved in the project, managing and archiving its data in EBAS."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:GALION skos:prefLabel "GALION"@en;
+  skos:definition "GALION is a network of lidar networks formed in 2008 and organized through the GAW programme to coordinate activities and provide comprehensive global profiling of atmospheric aerosols and clouds. The GALION chair and steering committee are led by the heads of the individual lidar networks. Each GALION network is an official GAW contributing network, via a signed letter of agreement with WMO."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:GAW-WDCA skos:prefLabel "GAW-WDCA"@en;
-  skos:altLabel "World Data Centre for Aerosols"@en;
-  skos:definition "The World Data Centre for Aerosols is the data repository and archive for microphysical, optical, and chemical properties of atmospheric aerosol of the World Meteorological Organisation's (WMO) Global Atmosphere Watch (GAW) programme."@en;
+  skos:altLabel "World Data Centre for Aerosols";
+  skos:definition "The GAW WDCA collects aerosol property data from GAW and other contributing stations. With respect to aerosols, the objective of GAW is to determine the spatio-temporal distribution of aerosol properties related to climate forcing and air quality on multi-decadal time scales and on regional, hemispheric, and global spatial scales."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:GAW-WDCRG skos:prefLabel "GAW-WDCRG"@en;
-  skos:altLabel "World Data Centre for Reactive Gases"@en;
-  skos:definition "The World Data Centre for Reactive Gases is the data repository and archive for reactive gases of the World Meteorological Organisation's (WMO) Global Atmosphere Watch (GAW) programme."@en;
+  skos:altLabel "World Data Centre for Reactive Gases";
+  skos:definition "The GAW WDCRG collects reactive-gas property data from GAW and other contributing stations. The reactive gases hosted at WDCRG are SO2, oxidized nitrogen species, ozone (tropospheric), and VOCs (the list will be extended as additional variables are added to the monitoring efforts)."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0003-3587-5926> .
 
 ACTRIS_ctrl_lists:GEOmon skos:prefLabel "GEOmon"@en;
+  skos:definition "Data from in-situ monitoring funded under the GEOMON project (EU-FP6). The GEOmon project ran from 2007 to 2011."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:GUAN skos:prefLabel "GUAN"@en;
-  skos:altLabel "German Ultrafine Aerosol Networ"@en;
-  skos:definition "GUAN is a joint observation network, which aims to improve our understanding of atmospheric aerosol particles with regard to human particle exposure and aerosol climate effects."@en;
+  skos:altLabel "German Ultrafine Aerosol Networ";
+  skos:definition "Aerosol property data from German stations, part of a network for tracking climate- and health-relevant ultrafine atmospheric particles."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:HELCOM skos:prefLabel "HELCOM"@en;
-  skos:altLabel "Baltic Marine Environment Protection Commission - Helsinki Commission"@en;
-  skos:definition "Atmospheric monitoring data for the assessment of the atmospheric input of selected contaminants to the Baltic sea area."@en;
+  skos:altLabel "Baltic Marine Environment Protection Commission - Helsinki Commission";
+  skos:definition "HELCOM is an intergovernmental organization bridging policy and science on matters related to the environment of the Baltic Sea. NILU hosts the official database for national reporting obligations to the programme."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0002-3500-6096> .
 
 ACTRIS_ctrl_lists:IMPACTS skos:prefLabel "IMPACTS"@en;
+  skos:definition "IMPACTS is a NORAD-funded project for monitoring of air concentrations and wet deposition of major inorganic ions at 5 rural locations in China, 2001-2003."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:IMPROVE skos:prefLabel "IMPROVE"@en;
+  skos:definition "IMPROVE is a long-running U.S. programme that measures air pollution and visibility in national parks and wilderness areas. EBAS holds a mirror of filter-based particle chemistry data."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:INDAAF skos:prefLabel "INDAAF"@en;
-  skos:altLabel "International Network to study Deposition and Atmospheric chemistry in AFrica"@en;
-  skos:definition "Atmospheric composition and deposition long-term monitoring in Africa"@en;
+  skos:altLabel "International Network to study Deposition and Atmospheric chemistry in AFrica";
+  skos:definition "INDAAF is a network dedicated to the long-term monitoring of atmospheric composition and deposition fluxes in Africa. Piloted by French research laboratories under CNRS/INSU and part of ACTRIS-FR, it contributes to international programmes such as IGAC-DEBITS and WMO-GAW. The network comprises 8 core stations across 7 West and Central African countries, plus two partner stations in South Africa and Tunisia, covering representative rural sites of Africa's main ecosystems (dry and wet savannas, equatorial forests)."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:InGOS skos:prefLabel "InGOS"@en;
+  skos:definition "InGOS was an EU project running from 2011 to 2015, aiming to strengthen and integrate Europe's observation capacity for non-CO2 greenhouse gases such as CH4, N2O, SF6, H2, and halocarbons. It worked to harmonize measurement methods, expand and upgrade observation infrastructure, and integrate marine, land-based, and remote-sensing data to better quantify emissions and detect emission hotspots. The resulting network aimed to help assess the effectiveness of climate mitigation policies and laid the groundwork for integration with the Integrated Carbon Observation System."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:MAMCS skos:prefLabel "MAMCS"@en;
-  skos:altLabel "Mediterranean atmospheric mercury cycle system"@en;
+  skos:altLabel "Mediterranean atmospheric mercury cycle system";
+  skos:definition "MAMCS was an EU-funded project, running from 1998 to 2000, for monitoring mercury in the Mediterranean region. The project aimed to improve understanding of the mechanisms influencing the dynamics of atmospheric mercury in the Mediterranean Sea region."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:MOCA skos:prefLabel "MOCA"@en;
-  skos:altLabel "Methane emissions from the Arctic OCean to the Atmosphere"@en;
-  skos:definition "MOCA is a project funded by the Norwegian Research Council that will apply advanced measurements and modelling to quantify the amount and present atmospheric impact of CH4 originating from MH."@en;
+  skos:altLabel "Methane emissions from the Arctic OCean to the Atmosphere";
+  skos:definition "MOCA aims to improve the description of the current environmental state of the Svalbard region, with particular focus on changes in CH4 emissions from the ocean and ocean-atmosphere fluxes of CH4."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:MOE skos:prefLabel "MOE"@en;
+  skos:definition "EU-funded project for monitoring mercury in Central Europe, including emission measurements, ambient air measurements, process and regional-scale modelling, and laboratory measurements."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:NAtChem skos:prefLabel "NAtChem"@en;
+  skos:definition "National Canadian umbrella network for precipitation chemistry monitoring."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:NDACC skos:prefLabel "NDACC"@en;
+  skos:definition "The Network for the Detection of Atmospheric Composition Change (NDACC) is an international network of over 110 ground-based remote-sensing stations worldwide, operating more than 160 active instruments to build long-term databases tracking changes and trends in atmospheric composition. Established in 1991 (originally as the Network for Detection of Stratospheric Change), it supports satellite validation, climate and air quality research, and atmospheric model development. NDACC is endorsed by agencies such as UNEP and contributes significantly to the WMO's Global Atmosphere Watch programme."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:NILU skos:prefLabel "NILU"@en;
-  skos:altLabel "Norwegian Institute for Air Research"@en;
-  skos:definition "Atmospheric measuremnts produced at NILU."@en;
+  skos:altLabel "Norwegian Institute for Air Research";
+  skos:definition "NILU is a Norwegian, non-profit, and independent climate and environmental research institute founded in 1969. It started as an institute for air research, under the name Norwegian Institute for Air Research, and has since expanded into national and international research on the composition of the atmosphere, climate change, air quality, environmental toxins, health effects, sustainable systems, circular economy, and digitalization."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0002-3500-6096> .
@@ -572,60 +566,68 @@ ACTRIS_ctrl_lists:noframework skos:prefLabel "no framework"@en;
   dct:contributor <https://orcid.org/0000-0002-3500-6096> .
 
 ACTRIS_ctrl_lists:NOAA-ESRL skos:prefLabel "NOAA-ESRL"@en;
+  skos:definition "The Earth System Research Laboratories (ESRL) are an alliance of four NOAA scientific labs, all located in the David Skaggs Research Center on the Department of Commerce campus in Boulder, Colorado. Organized under NOAA's Office of Oceanic and Atmospheric Research, these laboratories work together to advance scientific observations, modeling, and predictability of weather, climate, air quality, and water resources to strengthen the nation's economy and protect life and property."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:NOAA-GGGRN skos:prefLabel "NOAA-GGGRN"@en;
+  skos:definition "The Global Greenhouse Gas Reference Network measures the atmospheric distribution and trends of the three main long-term drivers of climate change — carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O) — as well as carbon monoxide (CO), which is an important indicator of air pollution. The Reference Network is part of NOAA's Global Monitoring Laboratory in Boulder, Colorado."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:OECD skos:prefLabel "OECD"@en;
+  skos:definition "Pre-project for EMEP - EMEP Home"@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:PARIS skos:prefLabel "PARIS"@en;
-  skos:altLabel "Process Attribution of Regional Emissions"@en;
-  skos:definition "“Process Attribution of Regional Emissions“ (PARIS) is a 4-year Horizon Europe research project (2023-2026). We aim to significantly increase our knowledge about the emissions of climate forcers from eight European countries. PARIS focuses on the interface between bottom-up and top-down approaches and aims to strengthen the collaboration between scientists and national inventory teams for the evaluation and development of national inventories."@en;
+  skos:altLabel "Process Attribution of Regional Emissions";
+  skos:definition "PARIS is a 4-year Horizon Europe research project (2023-2026) aiming to significantly increase knowledge about the emissions of climate forcers from eight European countries. It focuses on the interface between bottom-up and top-down approaches and aims to strengthen collaboration between scientists and national inventory teams for the evaluation and development of national inventories."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:PollenScience skos:prefLabel "PollenScience"@en;
-  skos:altLabel "Pollen Science"@en;
+  skos:altLabel "Pollen Science";
   skos:definition "The aim of Pollen Science is to collect and graphically display the data of different pollen measurement networks and stations."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ReGAME skos:prefLabel "ReGAME"@en;
-  skos:altLabel "REliable Global Methane Emissions estimates in a changing world"@en;
-  skos:definition "In ReGAME, Reliable Global Methane Emissions estimates in a changing world, we integrate new measurement technologies into models to determine why atmospheric methane (CH4) is increasing, and whether climate-sensitive Arctic CH4 reservoirs will release significant CH4 to the atmosphere"@en;
+  skos:altLabel "REliable Global Methane Emissions estimates in a changing world";
+  skos:definition "In ReGAME, advanced measurements from ground level, sea level, and atmospheric models are combined to understand why methane in the atmosphere is increasing, and whether climate-sensitive methane reservoirs in the Arctic may release significant amounts of methane as the climate changes. The project builds upon important experience gained in the MOCA project."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:RI-URBANS skos:prefLabel "RI-URBANS"@en;
+  skos:definition "RI-URBANS is an EU-funded project running from 2021 to 2025 that adapted advanced tools from atmospheric research infrastructures to address air quality challenges in cities and industrial areas, which are hotspots for air pollution. By building synergies between air quality monitoring networks and atmospheric research infrastructures, the project enhanced air quality observations to better assess pollution sources and health effects, supporting stronger policy decisions. It put this into practice through five pilot service tools implemented across nine European cities."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ROSHYDROMET skos:prefLabel "ROSHYDROMET"@en;
+  skos:definition "Data from the Russian national monitoring programme."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:SOGE skos:prefLabel "SOGE"@en;
+  skos:definition "SOGE is a network funded under EU-FP5, building on a combination of observations and modelling. The observations primarily consist of surface in-situ data collected continuously for a range of CFCs, HCFCs, and HFCs."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:SYLVA skos:prefLabel "SYLVA"@en;
-  skos:altLabel "SYLVA"@en;
-  skos:definition "The overall goal of SYLVA is to achieve a radical improvement and fill gaps in temporal resolution, timeliness, coverage, and availability of information about aeroalaeroallergens and other bioaerosols"@en;
+  skos:altLabel "SYLVA";
+  skos:definition "SYLVA is an EU-funded project for developing bioaerosol monitoring technologies and infrastructure across Europe, taking into account environment- and climate-related bioaerosol changes."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:UKDECC skos:prefLabel "UK DECC"@en;
+  skos:definition "UK DECC is Europe's first tall-tower greenhouse gas measurement network, consisting of four sites in the UK and Ireland measuring greenhouse and ozone-depleting gases from tall telecommunication towers. This work is funded by the Government's Department for Energy Security and Net Zero (DESNZ)."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:WeBaSOOP skos:prefLabel "WeBaSOOP"@en;
-  skos:altLabel "Research Reinforcing in the Western Balkans in Offline and Online Monitoring and Source Identification of Atmospheric Particles"@en;
+  skos:altLabel "Research Reinforcing in the Western Balkans in Offline and Online Monitoring and Source Identification of Atmospheric Particles";
+  skos:definition "WeBaSOOP is an EU project (TIME) with the goal of reinforcing, in Serbia, the coordinator (VINCA) and partner institutions' (IRMB, PHB) research hub with knowledge and skills related to particulate matter (PM) monitoring and assessment, aimed at association with infrastructure. The internationally leading partners (NILU, CSIC, UNG, DEAKIN) each have central roles in the infrastructures and extensive knowledge of, and experience with, the European research system."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
@@ -784,7 +786,7 @@ ACTRIS_ctrl_lists:aluminium skos:prefLabel "aluminium"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:fluorinatedethylenepropylenefilm skos:prefLabel "fluorinated ethylene propylene film"@en;
-  skos:altLabel "FEP film"@en;
+  skos:altLabel "FEP film";
   skos:broader ACTRIS_ctrl_lists:simulationchamberwalltypes;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
@@ -1241,148 +1243,283 @@ ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists skos:prefLabel "r
   skos:broader ACTRIS_ctrl_lists:usemetadata;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
+ACTRIS_ctrl_lists:service a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:software a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:tile a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:userroles a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:author, ACTRIS_ctrl_lists:custodian, ACTRIS_ctrl_lists:distributor,
+    ACTRIS_ctrl_lists:originator, ACTRIS_ctrl_lists:owner, ACTRIS_ctrl_lists:pointOfContact,
+    ACTRIS_ctrl_lists:principalInvestigator, ACTRIS_ctrl_lists:processor, ACTRIS_ctrl_lists:publisher,
+    ACTRIS_ctrl_lists:resourceProvider, ACTRIS_ctrl_lists:user;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:author a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:custodian a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:distributor a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:originator a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:owner a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:pointOfContact a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:principalInvestigator a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:processor a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:publisher a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:resourceProvider a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:user a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:identifier a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:identifiertype, ACTRIS_ctrl_lists:identifieruse;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:identifiertype a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:DOI, ACTRIS_ctrl_lists:handle, ACTRIS_ctrl_lists:ePIC,
+    ACTRIS_ctrl_lists:otherPID, ACTRIS_ctrl_lists:ROR, ACTRIS_ctrl_lists:ORCiD;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:DOI a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:submissionDOI, ACTRIS_ctrl_lists:versionDOI, ACTRIS_ctrl_lists:conceptDOI,
+    ACTRIS_ctrl_lists:collectionDOI;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:submissionDOI a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:versionDOI a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:conceptDOI a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:collectionDOI a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:handle a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:ePIC a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:otherPID a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:ROR a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:ORCiD a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:identifieruse a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:submissionPID, ACTRIS_ctrl_lists:versionPID, ACTRIS_ctrl_lists:conceptPID,
+    ACTRIS_ctrl_lists:collectionPID;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:submissionPID a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:versionPID a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:conceptPID a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:collectionPID a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:framework a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:ACTRIS, ACTRIS_ctrl_lists:AERONET, ACTRIS_ctrl_lists:AMAP,
+    ACTRIS_ctrl_lists:ARM, ACTRIS_ctrl_lists:ATMO-ACCESS, ACTRIS_ctrl_lists:ATMO-SERV,
+    ACTRIS_ctrl_lists:AutoPollen, ACTRIS_ctrl_lists:CAMP, ACTRIS_ctrl_lists:CAPMoN, ACTRIS_ctrl_lists:CARIBIC,
+    ACTRIS_ctrl_lists:CLOUDNET, ACTRIS_ctrl_lists:CREATE, ACTRIS_ctrl_lists:EANET, ACTRIS_ctrl_lists:EARLINET,
+    ACTRIS_ctrl_lists:EMEP, ACTRIS_ctrl_lists:EMEP_campaign, ACTRIS_ctrl_lists:EUCAARI,
+    ACTRIS_ctrl_lists:EUROCHAMP, ACTRIS_ctrl_lists:EUSAAR, ACTRIS_ctrl_lists:GALION, ACTRIS_ctrl_lists:GAW-WDCA,
+    ACTRIS_ctrl_lists:GAW-WDCRG, ACTRIS_ctrl_lists:GEOmon, ACTRIS_ctrl_lists:GUAN, ACTRIS_ctrl_lists:HELCOM,
+    ACTRIS_ctrl_lists:IMPACTS, ACTRIS_ctrl_lists:IMPROVE, ACTRIS_ctrl_lists:INDAAF, ACTRIS_ctrl_lists:InGOS,
+    ACTRIS_ctrl_lists:MAMCS, ACTRIS_ctrl_lists:MOCA, ACTRIS_ctrl_lists:MOE, ACTRIS_ctrl_lists:NAtChem,
+    ACTRIS_ctrl_lists:NDACC, ACTRIS_ctrl_lists:NILU, ACTRIS_ctrl_lists:noframework, ACTRIS_ctrl_lists:NOAA-ESRL,
+    ACTRIS_ctrl_lists:NOAA-GGGRN, ACTRIS_ctrl_lists:OECD, ACTRIS_ctrl_lists:PARIS, ACTRIS_ctrl_lists:PollenScience,
+    ACTRIS_ctrl_lists:ReGAME, ACTRIS_ctrl_lists:RI-URBANS, ACTRIS_ctrl_lists:ROSHYDROMET,
+    ACTRIS_ctrl_lists:SOGE, ACTRIS_ctrl_lists:SYLVA, ACTRIS_ctrl_lists:UKDECC, ACTRIS_ctrl_lists:WeBaSOOP;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:ACTRIS a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:AERONET a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
 ACTRIS_ctrl_lists:AMAP a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:ARM a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:ATMO-ACCESS a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:ATMO-SERV a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:AutoPollen a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:CAMP a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:CAPMoN a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:CARIBIC a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:CLOUDNET a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:CREATE a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:EANET a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:EARLINET a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:EMEP a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:EMEP_campaign a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:EUCAARI a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:EUROCHAMP a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:EUSAAR a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:GALION a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:GAW-WDCA a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:GAW-WDCRG a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:GEOmon a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:GUAN a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:HELCOM a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:IMPACTS a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:IMPROVE a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:INDAAF a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:InGOS a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:MAMCS a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:MOCA a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:MOE a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NAtChem a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NDACC a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NILU a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:noframework a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NOAA-ESRL a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NOAA-GGGRN a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:OECD a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:PARIS a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:PollenScience a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:ReGAME a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:RI-URBANS a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:ROSHYDROMET a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SOGE a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SYLVA a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:UKDECC a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WeBaSOOP a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Glossary a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:ACTRISdata;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:ACTRISdata a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:calibrationscale a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:Apel-Riemer, ACTRIS_ctrl_lists:Empa-2015-p, ACTRIS_ctrl_lists:MPI-2009,
@@ -1393,153 +1530,153 @@ ACTRIS_ctrl_lists:calibrationscale a skos:Concept;
     ACTRIS_ctrl_lists:WMOCH4X2004, ACTRIS_ctrl_lists:WMOCOX2004, ACTRIS_ctrl_lists:WMOCOX2014,
     ACTRIS_ctrl_lists:WMOCOX2014A, ACTRIS_ctrl_lists:WMOCO2X2007, ACTRIS_ctrl_lists:WMOCO2X2019,
     ACTRIS_ctrl_lists:WMON2OX2006A;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Apel-Riemer a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Empa-2015-p a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:MPI-2009 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NOAA-2003 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NOAA-2003B a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NOAA-2004 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NOAA-Jul10-p a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NOAA04 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NPL a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:NPLplusGPT a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SIO1998 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SIO2005 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SIO2007 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SIO2012 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SIO2014 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:SIO-p a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:UB-98 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:UB-p a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WMOCH4X2004 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WMOCOX2004 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WMOCOX2014 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WMOCOX2014A a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WMOCO2X2007 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WMOCO2X2019 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:WMON2OX2006A a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:usemetadata a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:simulationchambercontrolledlists, ACTRIS_ctrl_lists:aerosolinsitucontrolledlists,
     ACTRIS_ctrl_lists:cloudinsitucontrolledlists, ACTRIS_ctrl_lists:reactivetracegasinsitucontrolledlists,
     ACTRIS_ctrl_lists:aerosolremotesensingcontrolledlists, ACTRIS_ctrl_lists:cloudremotesensingcontrolledlists,
     ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:simulationchambercontrolledlists a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:simulationchamberlightsources, ACTRIS_ctrl_lists:simulationchamberwalltypes;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:simulationchamberlightsources a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:darkchamber, ACTRIS_ctrl_lists:fluorescentlamps, ACTRIS_ctrl_lists:naturalsunlight,
     ACTRIS_ctrl_lists:otherartificiallightsource, ACTRIS_ctrl_lists:xenonarclamps;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:darkchamber a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:fluorescentlamps a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:naturalsunlight a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:otherartificiallightsource a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:xenonarclamps a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:simulationchamberwalltypes a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:aluminium, ACTRIS_ctrl_lists:fluorinatedethylenepropylenefilm,
     ACTRIS_ctrl_lists:Pyrex, ACTRIS_ctrl_lists:quartz, ACTRIS_ctrl_lists:stainlesssteel;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:aluminium a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:fluorinatedethylenepropylenefilm a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Pyrex a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:quartz a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:stainlesssteel a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:aerosolinsitucontrolledlists a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:filtertype, ACTRIS_ctrl_lists:instrumentstatuscheck,
     ACTRIS_ctrl_lists:instrumentperformancecheck, ACTRIS_ctrl_lists:instrumentcalibration;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:filtertype a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:MageeAE33-FT, ACTRIS_ctrl_lists:Magee8050, ACTRIS_ctrl_lists:Magee8060;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:MageeAE33-FT a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Magee8050 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Magee8060 a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:instrumentstatuscheck a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:checkdiagnosticvalues, ACTRIS_ctrl_lists:checkcleanlinessofoptics,
@@ -1553,101 +1690,101 @@ ACTRIS_ctrl_lists:instrumentstatuscheck a skos:Concept;
     ACTRIS_ctrl_lists:telecovertest, ACTRIS_ctrl_lists:Rayleightfittest, ACTRIS_ctrl_lists:fulloverlapminimumheighttest,
     ACTRIS_ctrl_lists:triggerdelaytest, ACTRIS_ctrl_lists:darkcurrenttest, ACTRIS_ctrl_lists:offsetanglecheck,
     ACTRIS_ctrl_lists:calibrationfactorcheck, ACTRIS_ctrl_lists:GHKcoefficientscheck;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkdiagnosticvalues a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkcleanlinessofoptics a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:boundarycheck a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:negativeerrorcheck, ACTRIS_ctrl_lists:negativevaluescheck,
     ACTRIS_ctrl_lists:checkonAerosolOpticalDepth, ACTRIS_ctrl_lists:checkonIntegratedBackscatter,
     ACTRIS_ctrl_lists:checkonlidarratio, ACTRIS_ctrl_lists:checkonvolumedepolarization,
     ACTRIS_ctrl_lists:checkonparticledepolarization, ACTRIS_ctrl_lists:checkonwatervapormixingratio;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checksampleflow a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checksheathairflow a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkdataacquisition a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkoperatingfluids a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkfiltertapelength a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checktransmittancedecrease a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:instrumentperformancecheck a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:checkofdetectionefficiency, ACTRIS_ctrl_lists:checkofsizingaccuracy,
     ACTRIS_ctrl_lists:checkofbaseline-zerocheck, ACTRIS_ctrl_lists:checkofnoise, ACTRIS_ctrl_lists:checkofoffset,
     ACTRIS_ctrl_lists:checkoffilterspot, ACTRIS_ctrl_lists:checkofhighvoltage, ACTRIS_ctrl_lists:highspancheckorspangascheck;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkofdetectionefficiency a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkofsizingaccuracy a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkofbaseline-zerocheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkofnoise a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkofoffset a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkoffilterspot a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkofhighvoltage a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:highspancheckorspangascheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:instrumentcalibration a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:highvoltagecalibration, ACTRIS_ctrl_lists:highspancalibration,
     ACTRIS_ctrl_lists:flowcalibration;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:highvoltagecalibration a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:highspancalibration a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:flowcalibration a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:cloudinsitucontrolledlists a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:reactivetracegasinsitucontrolledlists a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:instrumentstatuscheck, ACTRIS_ctrl_lists:stationaudit;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:voltagesettingcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:flowsettingcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:pressuresettingcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:instrumentinterferencecheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:stationaudit a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:checkifprocessedaccordingtoCiGas-NMHCmeasurementguidelinerequirements,
@@ -1655,127 +1792,127 @@ ACTRIS_ctrl_lists:stationaudit a skos:Concept;
     ACTRIS_ctrl_lists:checkifprocessedaccordingtoCiGas-NOxmeasurementguidelinerequirements,
     ACTRIS_ctrl_lists:checkifprocessedaccordingtoCiGas-condensablesmeasurementguidelinerequirements,
     ACTRIS_ctrl_lists:checkifprocessedbyCARSapprovedlidarconfiguration;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkifprocessedaccordingtoCiGas-NMHCmeasurementguidelinerequirements
   a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkifprocessedaccordingtoCiGas-VOCmeasurementguidelinerequirements
   a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkifprocessedaccordingtoCiGas-NOxmeasurementguidelinerequirements
   a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkifprocessedaccordingtoCiGas-condensablesmeasurementguidelinerequirements
   a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:aerosolremotesensingcontrolledlists a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:boundarycheck, ACTRIS_ctrl_lists:combinedassessment,
     ACTRIS_ctrl_lists:physicaldependencecheck, ACTRIS_ctrl_lists:instrumentstatuscheck,
     ACTRIS_ctrl_lists:stationaudit;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:negativeerrorcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:negativevaluescheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkonAerosolOpticalDepth a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkonIntegratedBackscatter a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkonlidarratio a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkonvolumedepolarization a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkonparticledepolarization a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkonwatervapormixingratio a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:combinedassessment a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:Earlinetlegacydatalabeledascirruscontaminated, ACTRIS_ctrl_lists:checkonatmosphericmolecularcalculationsource;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Earlinetlegacydatalabeledascirruscontaminated a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkonatmosphericmolecularcalculationsource a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:physicaldependencecheck a skos:Concept;
   skos:narrower ACTRIS_ctrl_lists:consistencyofdifferentopticalproperties;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:consistencyofdifferentopticalproperties a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:batterylevelcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:trackingsystemcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:humiditysensorcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:temperaturesensorcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:calibrationshiftcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:opticscheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:collimatorcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:systemcablingcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:telecovertest a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:Rayleightfittest a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:fulloverlapminimumheighttest a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:triggerdelaytest a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:darkcurrenttest a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:offsetanglecheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:calibrationfactorcheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:GHKcoefficientscheck a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:checkifprocessedbyCARSapprovedlidarconfiguration a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:cloudremotesensingcontrolledlists a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists a skos:Concept;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:level skos:narrower ACTRIS_ctrl_lists:aggregate, ACTRIS_ctrl_lists:application,
     ACTRIS_ctrl_lists:attribute, ACTRIS_ctrl_lists:attributeType, ACTRIS_ctrl_lists:collection,
@@ -1786,153 +1923,56 @@ ACTRIS_ctrl_lists:level skos:narrower ACTRIS_ctrl_lists:aggregate, ACTRIS_ctrl_l
     ACTRIS_ctrl_lists:nonGeographicDataset, ACTRIS_ctrl_lists:product, ACTRIS_ctrl_lists:propertyType,
     ACTRIS_ctrl_lists:repository, ACTRIS_ctrl_lists:sample, ACTRIS_ctrl_lists:series,
     ACTRIS_ctrl_lists:service, ACTRIS_ctrl_lists:software, ACTRIS_ctrl_lists:tile;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:userroles skos:narrower ACTRIS_ctrl_lists:author, ACTRIS_ctrl_lists:custodian,
-    ACTRIS_ctrl_lists:distributor, ACTRIS_ctrl_lists:originator, ACTRIS_ctrl_lists:owner,
-    ACTRIS_ctrl_lists:pointOfContact, ACTRIS_ctrl_lists:principalInvestigator, ACTRIS_ctrl_lists:processor,
-    ACTRIS_ctrl_lists:publisher, ACTRIS_ctrl_lists:resourceProvider, ACTRIS_ctrl_lists:user;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:aggregate skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:identifier skos:narrower ACTRIS_ctrl_lists:identifiertype, ACTRIS_ctrl_lists:identifieruse;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:application skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:identifiertype skos:narrower ACTRIS_ctrl_lists:DOI, ACTRIS_ctrl_lists:handle,
-    ACTRIS_ctrl_lists:ePIC, ACTRIS_ctrl_lists:otherPID, ACTRIS_ctrl_lists:ROR, ACTRIS_ctrl_lists:ORCiD;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:attribute skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:DOI skos:narrower ACTRIS_ctrl_lists:submissionDOI, ACTRIS_ctrl_lists:versionDOI,
-    ACTRIS_ctrl_lists:conceptDOI, ACTRIS_ctrl_lists:collectionDOI;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:attributeType skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:identifieruse skos:narrower ACTRIS_ctrl_lists:submissionPID, ACTRIS_ctrl_lists:versionPID,
-    ACTRIS_ctrl_lists:conceptPID, ACTRIS_ctrl_lists:collectionPID;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:collection skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:framework skos:narrower ACTRIS_ctrl_lists:ACTRIS, ACTRIS_ctrl_lists:AERONET,
-    ACTRIS_ctrl_lists:AMAP, ACTRIS_ctrl_lists:ARM, ACTRIS_ctrl_lists:ATMO-ACCESS, ACTRIS_ctrl_lists:AutoPollen,
-    ACTRIS_ctrl_lists:CAMP, ACTRIS_ctrl_lists:CAPMoN, ACTRIS_ctrl_lists:CARIBIC, ACTRIS_ctrl_lists:CLOUDNET,
-    ACTRIS_ctrl_lists:CREATE, ACTRIS_ctrl_lists:EANET, ACTRIS_ctrl_lists:EARLINET, ACTRIS_ctrl_lists:EMEP,
-    ACTRIS_ctrl_lists:EMEP_campaign, ACTRIS_ctrl_lists:EUCAARI, ACTRIS_ctrl_lists:EUROCHAMP,
-    ACTRIS_ctrl_lists:EUSAAR, ACTRIS_ctrl_lists:GALION, ACTRIS_ctrl_lists:GAW-WDCA, ACTRIS_ctrl_lists:GAW-WDCRG,
-    ACTRIS_ctrl_lists:GEOmon, ACTRIS_ctrl_lists:GUAN, ACTRIS_ctrl_lists:HELCOM, ACTRIS_ctrl_lists:IMPACTS,
-    ACTRIS_ctrl_lists:IMPROVE, ACTRIS_ctrl_lists:INDAAF, ACTRIS_ctrl_lists:InGOS, ACTRIS_ctrl_lists:MAMCS,
-    ACTRIS_ctrl_lists:MOCA, ACTRIS_ctrl_lists:MOE, ACTRIS_ctrl_lists:NAtChem, ACTRIS_ctrl_lists:NDACC,
-    ACTRIS_ctrl_lists:NILU, ACTRIS_ctrl_lists:noframework, ACTRIS_ctrl_lists:NOAA-ESRL,
-    ACTRIS_ctrl_lists:NOAA-GGGRN, ACTRIS_ctrl_lists:OECD, ACTRIS_ctrl_lists:PARIS, ACTRIS_ctrl_lists:PollenScience,
-    ACTRIS_ctrl_lists:ReGAME, ACTRIS_ctrl_lists:RI-URBANS, ACTRIS_ctrl_lists:ROSHYDROMET,
-    ACTRIS_ctrl_lists:SOGE, ACTRIS_ctrl_lists:SYLVA, ACTRIS_ctrl_lists:UKDECC, ACTRIS_ctrl_lists:WeBaSOOP;
-  skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:collectionHardware skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:aggregate skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:collectionSession skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:application skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:coverage skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:attribute skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:dataset skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:attributeType skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:dimensionGroup skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:collection skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:document skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:collectionHardware skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:feature skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:collectionSession skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:featureType skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:coverage skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:fieldSession skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:dataset skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:initiative skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:dimensionGroup skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:metadata skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:document skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:model skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:feature skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:nonGeographicDataset skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:featureType skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:product skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:fieldSession skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:propertyType skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:initiative skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:repository skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:metadata skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:sample skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:model skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
+ACTRIS_ctrl_lists:series skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:nonGeographicDataset skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:product skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:propertyType skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:repository skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:sample skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:series skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:service skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:software skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:tile skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:author skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:custodian skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:distributor skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:originator skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:owner skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:pointOfContact skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:principalInvestigator skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:processor skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:publisher skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:resourceProvider skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:user skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:submissionDOI skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:versionDOI skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:conceptDOI skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:collectionDOI skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:handle skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:ePIC skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:otherPID skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:ROR skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:ORCiD skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:submissionPID skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:versionPID skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:conceptPID skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:collectionPID skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:ACTRIS skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:AERONET skos:inScheme <https://vocabulary.actris.nilu.no/actris_controlled_lists/> .
-
-<https://vocabulary.actris.nilu.no/actris_controlled_lists/> a skos:ConceptScheme;
+<https://dev-voc.actris.nilu.no/actris_controlled_lists/> a skos:ConceptScheme;
   skos:hasTopConcept ACTRIS_ctrl_lists:level, ACTRIS_ctrl_lists:userroles, ACTRIS_ctrl_lists:identifier,
     ACTRIS_ctrl_lists:framework, ACTRIS_ctrl_lists:Glossary, ACTRIS_ctrl_lists:calibrationscale,
     ACTRIS_ctrl_lists:usemetadata .
