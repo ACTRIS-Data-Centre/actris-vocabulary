@@ -31,8 +31,8 @@
   dct:contributor <https://orcid.org/0000-0001-9250-9813/>;
   dc:license <https://creativecommons.org/publicdomain/zero/1.0/>;
   pav:createdOn "2022-12-16T16:40:00+01:00";
-  pav:lastUpdatedOn "2026-11-26T09:51:00+01:00";
-  pav:version "1.1.3" .
+  pav:lastUpdatedOn "2026-11-26T09:53:00+01:00";
+  pav:version "1.1.4" .
 
 ACTRIS_ctrl_lists:level a skos:Concept;
   skos:prefLabel "level"@en;
@@ -482,7 +482,7 @@ ACTRIS_ctrl_lists:GAW-WDCA skos:prefLabel "GAW-WDCA"@en;
 
 ACTRIS_ctrl_lists:GAW-WDCRG skos:prefLabel "GAW-WDCRG"@en;
   skos:altLabel "World Data Centre for Reactive Gases";
-  skos:definition "The GAW WDCRG collects reactive-gas property data from GAW and other contributing stations. The reactive gases hosted at WDCRG are SO2, oxidized nitrogen species, ozone (tropospheric), and VOCs (the list will be extended as additional variables are added to the monitoring efforts)."@en;
+  skos:definition "The GAW WDCRG collects reactive-gas property data from GAW and other contributing stations. The reactive gases hosted at WDCRG are SO2, oxidized nitrogen species, ozone (tropospheric), and VOCs (the list will be extended as additional variables are added to the monitoring efforts). IMPORTANT: datasets of uncertain quality have are guarded by password. Access is available upon request (ebas@nilu.no)."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0003-3587-5926> .
