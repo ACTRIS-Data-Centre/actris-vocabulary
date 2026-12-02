@@ -1,42 +1,41 @@
 @prefix schema: <http://schema.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix xls2rdf: <https://xls2rdf.sparna.fr/vocabulary#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix skosthes: <http://purl.org/iso25964/skos-thes#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix ACTRIS_ctrl_lists: <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 @prefix qb: <http://purl.org/linked-data/cube#> .
 @prefix ACTRIS_vocab: <https://dev-voc.actris.nilu.no/actris_vocab/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix doap: <http://usefulinc.com/ns/doap#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix euvoc: <http://publications.europa.eu/ontology/euvoc#> .
-@prefix shui: <http://www.w3.org/ns/shacl-ui#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix pav: <http://purl.org/pav/> .
-@prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix org: <http://www.w3.org/ns/org#> .
-@prefix xls2rdf: <https://xls2rdf.sparna.fr/vocabulary#> .
-@prefix ACTRIS_ctrl_lists: <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix skosxl: <http://www.w3.org/2008/05/skos-xl#> .
 
-<https://dev-voc.actris.nilu.no/actris_controlled_lists/> skos:prefLabel "ACTRIS Controlled Lists";
-  dct:title "ACTRIS Controlled Lists";
-  dct:description "Lists of controlled terms used in ACTRIS";
+<https://dev-voc.actris.nilu.no/actris_controlled_lists/> skos:prefLabel "ACTRIS Controlled Lists"@en;
+  dct:title "ACTRIS Controlled Lists"@en;
+  dct:description "Lists of controlled terms used in ACTRIS"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470/>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813/>;
   dc:license <https://creativecommons.org/publicdomain/zero/1.0/>;
-  pav:createdOn "2022-12-16T16:40:00+01:00";
-  pav:lastUpdatedOn "2026-11-26T09:53:00+01:00";
-  pav:version "1.1.5" .
+  pav:createdOn "2022-12-16T16:40:00+01:00"@en;
+  pav:lastUpdatedOn "2026-11-26T09:53:00+01:00"@en;
+  pav:version "1.1.5"@en .
 
 ACTRIS_ctrl_lists:level a skos:Concept;
   skos:prefLabel "level"@en;
-  skos:altLabel "hierarchyLevel";
+  skos:altLabel "hierarchyLevel"@en;
   skos:definition "Taken from ISO19115, and used to conform with WIS metadata standard and profile. ISO 19115 defines a det of hierarchy levels of metadata, where most metadata are defined on higher levels, and only modifications are done at lower levels. Definitions for individual level concepts can’t be given since the definitions in ISO 19115 don’t give useful additional information."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
@@ -195,7 +194,7 @@ ACTRIS_ctrl_lists:tile skos:prefLabel "tile"@en;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
 ACTRIS_ctrl_lists:userroles skos:prefLabel "user roles"@en;
-  skos:altLabel "UserRoles";
+  skos:altLabel "UserRoles"@en;
   skos:definition "Function performed by the responsible party."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
@@ -271,14 +270,14 @@ ACTRIS_ctrl_lists:identifier skos:prefLabel "identifier"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:identifiertype skos:prefLabel "identifier type"@en;
-  skos:altLabel "IdentifierTypes";
+  skos:altLabel "IdentifierTypes"@en;
   skos:definition "Types of persistent identifiers used in ACTRIS."@en;
   skos:broader ACTRIS_ctrl_lists:identifier;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
 ACTRIS_ctrl_lists:DOI skos:prefLabel "DOI"@en;
-  skos:altLabel "Digital Object Identifier";
+  skos:altLabel "Digital Object Identifier"@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://www.doi.org/>;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
@@ -321,20 +320,20 @@ ACTRIS_ctrl_lists:ePIC skos:prefLabel "ePIC"@en;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
 ACTRIS_ctrl_lists:otherPID skos:prefLabel "other PID"@en;
-  skos:altLabel "other persistent identifier";
+  skos:altLabel "other persistent identifier"@en;
   skos:definition "Any non-standard type of persistent identifier."@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ROR skos:prefLabel "ROR"@en;
-  skos:altLabel "Research Organization Registry identifier";
+  skos:altLabel "Research Organization Registry identifier"@en;
   skos:definition "Research Organization Registry identifier"@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://ror.org>;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ORCiD skos:prefLabel "ORCiD"@en;
-  skos:altLabel "Open Researcher and Contributor ID";
+  skos:altLabel "Open Researcher and Contributor ID"@en;
   skos:definition "Open Researcher and Contributor ID"@en;
   skos:broader ACTRIS_ctrl_lists:identifiertype;
   skos:exactMatch <https://orcid.org>;
@@ -363,12 +362,12 @@ ACTRIS_ctrl_lists:collectionPID skos:prefLabel "collection PID"@en;
   skos:broader ACTRIS_ctrl_lists:identifieruse .
 
 ACTRIS_ctrl_lists:framework skos:prefLabel "framework"@en;
-  skos:altLabel "network";
+  skos:altLabel "network"@en;
   skos:definition "Association of entities to which the data are associated to. May be a project, a reasearch infrastructure, a network, or similar."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ACTRIS skos:prefLabel "ACTRIS"@en;
-  skos:altLabel "European Research Infrastructure for the observation of Aerosol, Clouds, and Trace gases";
+  skos:altLabel "European Research Infrastructure for the observation of Aerosol, Clouds, and Trace gases"@en;
   skos:definition "The Aerosol, Clouds, and Trace Gases Research Infrastructure (ACTRIS) is the pan-European Research Infrastructure (RI) that consolidates activities among European partners for observations of aerosols, clouds, and trace gases, and for understanding the related atmospheric processes, providing services to a wide range of user groups."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -389,19 +388,19 @@ ACTRIS_ctrl_lists:ARM skos:prefLabel "ARM"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ATMO-ACCESS skos:prefLabel "ATMO-ACCESS"@en;
-  skos:altLabel "Sustainable Access to Atmospheric Research Facilities";
+  skos:altLabel "Sustainable Access to Atmospheric Research Facilities"@en;
   skos:definition "ATMO-ACCESS is an EU Horizon 2020 pilot project designed to integrate and provide sustainable access to more than 50 European and global atmospheric research facilities. The project ran until 30 September 2025 and delivered a series of recommendations for establishing a comprehensive and sustainable framework for access to distributed atmospheric Research Infrastructures (RI), ensuring integrated access to and optimized use of the services they provide."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ATMO-SERV skos:prefLabel "ATMO-SERV"@en;
-  skos:altLabel "ATMOspheric research infrastructure SERVices for curiosity-driven research";
+  skos:altLabel "ATMOspheric research infrastructure SERVices for curiosity-driven research"@en;
   skos:definition "ATMO-SERV brings together all European atmospheric Research Infrastructures (RIs) – ACTRIS, ICOS, IAGOS, EISCAT_3D and SIOS – complemented by the ARISE and ASCENT networks, the health-focused EIRENE RI, and international access providers in South Africa, India, Lebanon, Brazil and the USA. For the first time, this unique consortium integrates the full spectrum of atmospheric observations, from the Earth’s surface to the upper atmosphere, as well as the human exposure research, addressing the intertwined challenges of climate change, air quality, extreme events and health impacts. The project provides curiosity-driven transnational and virtual access to over 90 state-of-the-art facilities and 12 digital services, with harmonised access management via the ACTRIS Service and Access Management Unit."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:AutoPollen skos:prefLabel "AutoPollen"@en;
-  skos:altLabel "EUMETNET AutoPollen programme";
+  skos:altLabel "EUMETNET AutoPollen programme"@en;
   skos:definition "The EUMETNET AutoPollen Programme is a European cooperative network developing automatic, real-time monitoring of atmospheric pollen and fungal spores."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -442,7 +441,7 @@ ACTRIS_ctrl_lists:EARLINET skos:prefLabel "EARLINET"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EMEP skos:prefLabel "EMEP"@en;
-  skos:altLabel "European Monitoring and Evaluation Programme";
+  skos:altLabel "European Monitoring and Evaluation Programme"@en;
   skos:definition "NILU hosts the official database for EMEP data, which comprises the majority of data in EBAS. EMEP is a co-operative programme for monitoring and evaluating the long-range transmission of air pollutants in Europe, scientifically based and policy-driven under the Convention on Long-range Transboundary Air Pollution (CLRTAP), for international cooperation to solve transboundary air pollution problems."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -463,7 +462,7 @@ ACTRIS_ctrl_lists:EUROCHAMP skos:prefLabel "EUROCHAMP"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:EUSAAR skos:prefLabel "EUSAAR"@en;
-  skos:altLabel "European Supersites for Atmospheric Aerosol Research";
+  skos:altLabel "European Supersites for Atmospheric Aerosol Research"@en;
   skos:definition "EUSAAR is an EC-FP6 infrastructure project to support the development of aerosol research undertaken at the joint EMEP/GAW supersites. NILU has been heavily involved in the project, managing and archiving its data in EBAS."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -474,14 +473,14 @@ ACTRIS_ctrl_lists:GALION skos:prefLabel "GALION"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:GAW-WDCA skos:prefLabel "GAW-WDCA"@en;
-  skos:altLabel "World Data Centre for Aerosols";
+  skos:altLabel "World Data Centre for Aerosols"@en;
   skos:definition "The GAW WDCA collects aerosol property data from GAW and other contributing stations. With respect to aerosols, the objective of GAW is to determine the spatio-temporal distribution of aerosol properties related to climate forcing and air quality on multi-decadal time scales and on regional, hemispheric, and global spatial scales."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:GAW-WDCRG skos:prefLabel "GAW-WDCRG"@en;
-  skos:altLabel "World Data Centre for Reactive Gases";
+  skos:altLabel "World Data Centre for Reactive Gases"@en;
   skos:definition "The GAW WDCRG collects reactive-gas property data from GAW and other contributing stations. The reactive gases hosted at WDCRG are SO2, oxidized nitrogen species, ozone (tropospheric), and VOCs (the list will be extended as additional variables are added to the monitoring efforts). IMPORTANT: datasets of uncertain quality have are guarded by password. Access is available upon request (ebas@nilu.no)."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
@@ -493,13 +492,13 @@ ACTRIS_ctrl_lists:GEOmon skos:prefLabel "GEOmon"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:GUAN skos:prefLabel "GUAN"@en;
-  skos:altLabel "German Ultrafine Aerosol Networ";
+  skos:altLabel "German Ultrafine Aerosol Networ"@en;
   skos:definition "Aerosol property data from German stations, part of a network for tracking climate- and health-relevant ultrafine atmospheric particles."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:HELCOM skos:prefLabel "HELCOM"@en;
-  skos:altLabel "Baltic Marine Environment Protection Commission - Helsinki Commission";
+  skos:altLabel "Baltic Marine Environment Protection Commission - Helsinki Commission"@en;
   skos:definition "HELCOM is an intergovernmental organization bridging policy and science on matters related to the environment of the Baltic Sea. NILU hosts the official database for national reporting obligations to the programme."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
@@ -516,7 +515,7 @@ ACTRIS_ctrl_lists:IMPROVE skos:prefLabel "IMPROVE"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:INDAAF skos:prefLabel "INDAAF"@en;
-  skos:altLabel "International Network to study Deposition and Atmospheric chemistry in AFrica";
+  skos:altLabel "International Network to study Deposition and Atmospheric chemistry in AFrica"@en;
   skos:definition "INDAAF is a network dedicated to the long-term monitoring of atmospheric composition and deposition fluxes in Africa. Piloted by French research laboratories under CNRS/INSU and part of ACTRIS-FR, it contributes to international programmes such as IGAC-DEBITS and WMO-GAW. The network comprises 8 core stations across 7 West and Central African countries, plus two partner stations in South Africa and Tunisia, covering representative rural sites of Africa's main ecosystems (dry and wet savannas, equatorial forests)."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -527,13 +526,13 @@ ACTRIS_ctrl_lists:InGOS skos:prefLabel "InGOS"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:MAMCS skos:prefLabel "MAMCS"@en;
-  skos:altLabel "Mediterranean atmospheric mercury cycle system";
+  skos:altLabel "Mediterranean atmospheric mercury cycle system"@en;
   skos:definition "MAMCS was an EU-funded project, running from 1998 to 2000, for monitoring mercury in the Mediterranean region. The project aimed to improve understanding of the mechanisms influencing the dynamics of atmospheric mercury in the Mediterranean Sea region."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:MOCA skos:prefLabel "MOCA"@en;
-  skos:altLabel "Methane emissions from the Arctic OCean to the Atmosphere";
+  skos:altLabel "Methane emissions from the Arctic OCean to the Atmosphere"@en;
   skos:definition "MOCA aims to improve the description of the current environmental state of the Svalbard region, with particular focus on changes in CH4 emissions from the ocean and ocean-atmosphere fluxes of CH4."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -554,7 +553,7 @@ ACTRIS_ctrl_lists:NDACC skos:prefLabel "NDACC"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:NILU skos:prefLabel "NILU"@en;
-  skos:altLabel "Norwegian Institute for Air Research";
+  skos:altLabel "Norwegian Institute for Air Research"@en;
   skos:definition "NILU is a Norwegian, non-profit, and independent climate and environmental research institute founded in 1969. It started as an institute for air research, under the name Norwegian Institute for Air Research, and has since expanded into national and international research on the composition of the atmosphere, climate change, air quality, environmental toxins, health effects, sustainable systems, circular economy, and digitalization."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
@@ -582,19 +581,19 @@ ACTRIS_ctrl_lists:OECD skos:prefLabel "OECD"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:PARIS skos:prefLabel "PARIS"@en;
-  skos:altLabel "Process Attribution of Regional Emissions";
+  skos:altLabel "Process Attribution of Regional Emissions"@en;
   skos:definition "PARIS is a 4-year Horizon Europe research project (2023-2026) aiming to significantly increase knowledge about the emissions of climate forcers from eight European countries. It focuses on the interface between bottom-up and top-down approaches and aims to strengthen collaboration between scientists and national inventory teams for the evaluation and development of national inventories."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:PollenScience skos:prefLabel "PollenScience"@en;
-  skos:altLabel "Pollen Science";
+  skos:altLabel "Pollen Science"@en;
   skos:definition "The aim of Pollen Science is to collect and graphically display the data of different pollen measurement networks and stations."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:ReGAME skos:prefLabel "ReGAME"@en;
-  skos:altLabel "REliable Global Methane Emissions estimates in a changing world";
+  skos:altLabel "REliable Global Methane Emissions estimates in a changing world"@en;
   skos:definition "In ReGAME, advanced measurements from ground level, sea level, and atmospheric models are combined to understand why methane in the atmosphere is increasing, and whether climate-sensitive methane reservoirs in the Arctic may release significant amounts of methane as the climate changes. The project builds upon important experience gained in the MOCA project."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -615,7 +614,7 @@ ACTRIS_ctrl_lists:SOGE skos:prefLabel "SOGE"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:SYLVA skos:prefLabel "SYLVA"@en;
-  skos:altLabel "SYLVA";
+  skos:altLabel "SYLVA"@en;
   skos:definition "SYLVA is an EU-funded project for developing bioaerosol monitoring technologies and infrastructure across Europe, taking into account environment- and climate-related bioaerosol changes."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -626,7 +625,7 @@ ACTRIS_ctrl_lists:UKDECC skos:prefLabel "UK DECC"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:WeBaSOOP skos:prefLabel "WeBaSOOP"@en;
-  skos:altLabel "Research Reinforcing in the Western Balkans in Offline and Online Monitoring and Source Identification of Atmospheric Particles";
+  skos:altLabel "Research Reinforcing in the Western Balkans in Offline and Online Monitoring and Source Identification of Atmospheric Particles"@en;
   skos:definition "WeBaSOOP is an EU project (TIME) with the goal of reinforcing, in Serbia, the coordinator (VINCA) and partner institutions' (IRMB, PHB) research hub with knowledge and skills related to particulate matter (PM) monitoring and assessment, aimed at association with infrastructure. The internationally leading partners (NILU, CSIC, UNG, DEAKIN) each have central roles in the infrastructures and extensive knowledge of, and experience with, the European research system."@en;
   skos:broader ACTRIS_ctrl_lists:framework;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -786,7 +785,7 @@ ACTRIS_ctrl_lists:aluminium skos:prefLabel "aluminium"@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
 ACTRIS_ctrl_lists:fluorinatedethylenepropylenefilm skos:prefLabel "fluorinated ethylene propylene film"@en;
-  skos:altLabel "FEP film";
+  skos:altLabel "FEP film"@en;
   skos:broader ACTRIS_ctrl_lists:simulationchamberwalltypes;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
@@ -1976,3 +1975,18 @@ ACTRIS_ctrl_lists:series skos:inScheme <https://dev-voc.actris.nilu.no/actris_co
   skos:hasTopConcept ACTRIS_ctrl_lists:level, ACTRIS_ctrl_lists:userroles, ACTRIS_ctrl_lists:identifier,
     ACTRIS_ctrl_lists:framework, ACTRIS_ctrl_lists:Glossary, ACTRIS_ctrl_lists:calibrationscale,
     ACTRIS_ctrl_lists:usemetadata .
+
+iop:hasObjectOfInterest a owl:ObjectProperty;
+  rdfs:label "Object Of Interest"@en .
+
+iop:hasProperty a owl:ObjectProperty;
+  rdfs:label "Observed Property"@en .
+
+iop:hasMatrix a owl:ObjectProperty;
+  rdfs:label "Observation Matrix"@en .
+
+iop:hasContextObject a owl:ObjectProperty;
+  rdfs:label "Context Object"@en .
+
+iop:hasConstraint a owl:ObjectProperty;
+  rdfs:label "Constraint"@en .
