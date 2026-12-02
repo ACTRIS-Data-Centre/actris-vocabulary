@@ -33,147 +33,123 @@
   pav:lastUpdatedOn "2026-11-26T09:53:00+01:00"@en;
   pav:version "1.1.5"@en .
 
-ACTRIS_ctrl_lists:level a skos:Concept;
-  skos:prefLabel "level"@en;
+ACTRIS_ctrl_lists:level skos:prefLabel "level"@en;
   skos:altLabel "hierarchyLevel"@en;
   skos:definition "Taken from ISO19115, and used to conform with WIS metadata standard and profile. ISO 19115 defines a det of hierarchy levels of metadata, where most metadata are defined on higher levels, and only modifications are done at lower levels. Definitions for individual level concepts can’t be given since the definitions in ISO 19115 don’t give useful additional information."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:aggregate a skos:Concept;
-  skos:prefLabel "aggregate"@en;
+ACTRIS_ctrl_lists:aggregate skos:prefLabel "aggregate"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:application a skos:Concept;
-  skos:prefLabel "application"@en;
+ACTRIS_ctrl_lists:application skos:prefLabel "application"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:attribute a skos:Concept;
-  skos:prefLabel "attribute"@en;
+ACTRIS_ctrl_lists:attribute skos:prefLabel "attribute"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:attributeType a skos:Concept;
-  skos:prefLabel "attributeType"@en;
+ACTRIS_ctrl_lists:attributeType skos:prefLabel "attributeType"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:collection a skos:Concept;
-  skos:prefLabel "collection"@en;
+ACTRIS_ctrl_lists:collection skos:prefLabel "collection"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:collectionHardware a skos:Concept;
-  skos:prefLabel "collectionHardware"@en;
+ACTRIS_ctrl_lists:collectionHardware skos:prefLabel "collectionHardware"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:collectionSession a skos:Concept;
-  skos:prefLabel "collectionSession"@en;
+ACTRIS_ctrl_lists:collectionSession skos:prefLabel "collectionSession"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:coverage a skos:Concept;
-  skos:prefLabel "coverage"@en;
+ACTRIS_ctrl_lists:coverage skos:prefLabel "coverage"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:dataset a skos:Concept;
-  skos:prefLabel "dataset"@en;
+ACTRIS_ctrl_lists:dataset skos:prefLabel "dataset"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:dimensionGroup a skos:Concept;
-  skos:prefLabel "dimensionGroup"@en;
+ACTRIS_ctrl_lists:dimensionGroup skos:prefLabel "dimensionGroup"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:document a skos:Concept;
-  skos:prefLabel "document"@en;
+ACTRIS_ctrl_lists:document skos:prefLabel "document"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:feature a skos:Concept;
-  skos:prefLabel "feature"@en;
+ACTRIS_ctrl_lists:feature skos:prefLabel "feature"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:featureType a skos:Concept;
-  skos:prefLabel "featureType"@en;
+ACTRIS_ctrl_lists:featureType skos:prefLabel "featureType"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:fieldSession a skos:Concept;
-  skos:prefLabel "fieldSession"@en;
+ACTRIS_ctrl_lists:fieldSession skos:prefLabel "fieldSession"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:initiative a skos:Concept;
-  skos:prefLabel "initiative"@en;
+ACTRIS_ctrl_lists:initiative skos:prefLabel "initiative"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:metadata a skos:Concept;
-  skos:prefLabel "metadata"@en;
+ACTRIS_ctrl_lists:metadata skos:prefLabel "metadata"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:model a skos:Concept;
-  skos:prefLabel "model"@en;
+ACTRIS_ctrl_lists:model skos:prefLabel "model"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:nonGeographicDataset a skos:Concept;
-  skos:prefLabel "nonGeographicDataset"@en;
+ACTRIS_ctrl_lists:nonGeographicDataset skos:prefLabel "nonGeographicDataset"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:product a skos:Concept;
-  skos:prefLabel "product"@en;
+ACTRIS_ctrl_lists:product skos:prefLabel "product"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:propertyType a skos:Concept;
-  skos:prefLabel "propertyType"@en;
+ACTRIS_ctrl_lists:propertyType skos:prefLabel "propertyType"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:repository a skos:Concept;
-  skos:prefLabel "repository"@en;
+ACTRIS_ctrl_lists:repository skos:prefLabel "repository"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:sample a skos:Concept;
-  skos:prefLabel "sample"@en;
+ACTRIS_ctrl_lists:sample skos:prefLabel "sample"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
 
-ACTRIS_ctrl_lists:series a skos:Concept;
-  skos:prefLabel "series"@en;
+ACTRIS_ctrl_lists:series skos:prefLabel "series"@en;
   skos:broader ACTRIS_ctrl_lists:level;
   dct:creator <https://orcid.org/0000-0002-3380-3470>;
   dct:contributor <https://orcid.org/0000-0001-9250-9813> .
@@ -748,6 +724,43 @@ ACTRIS_ctrl_lists:usemetadata skos:prefLabel "use metadata"@en;
   skos:definition "Controlled vocabulary for detailed descriptions of operating procedures."@en;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
 
+ACTRIS_ctrl_lists:insitucontrolledlists skos:prefLabel "in situ controlled lists"@en;
+  skos:broader ACTRIS_ctrl_lists:usemetadata;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:qualitycontrolflags skos:prefLabel "quality control flags"@en;
+  skos:broader ACTRIS_ctrl_lists:insitucontrolledlists;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:000 skos:prefLabel "000"@en;
+  skos:definition "Valid measurement"@en;
+  skos:broader ACTRIS_ctrl_lists:qualitycontrolflags;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:111 skos:prefLabel "111"@en;
+  skos:definition "Irregular data checked and accepted by data originator. Valid measurement"@en;
+  skos:broader ACTRIS_ctrl_lists:qualitycontrolflags;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:147 skos:prefLabel "147"@en;
+  skos:definition "Below theoretical detection limit or formal Q/A limit, but a value has been measured and reported and is considered valid"@en;
+  skos:broader ACTRIS_ctrl_lists:qualitycontrolflags;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:459 skos:prefLabel "459"@en;
+  skos:definition "Extreme value, unspecified error"@en;
+  skos:broader ACTRIS_ctrl_lists:qualitycontrolflags;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:460 skos:prefLabel "460"@en;
+  skos:definition "Contamination suspected"@en;
+  skos:broader ACTRIS_ctrl_lists:qualitycontrolflags;
+  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+
+ACTRIS_ctrl_lists:470 skos:prefLabel "470"@en .
+
+ACTRIS_ctrl_lists:471 skos:prefLabel "471"@en .
+
 ACTRIS_ctrl_lists:simulationchambercontrolledlists skos:prefLabel "simulation chamber controlled lists"@en;
   skos:broader ACTRIS_ctrl_lists:usemetadata;
   dct:creator <https://orcid.org/0000-0002-3380-3470> .
@@ -1236,11 +1249,97 @@ ACTRIS_ctrl_lists:checkifprocessedbyCARSapprovedlidarconfiguration skos:prefLabe
 
 ACTRIS_ctrl_lists:cloudremotesensingcontrolledlists skos:prefLabel "cloud remote sensing controlled lists"@en;
   skos:broader ACTRIS_ctrl_lists:usemetadata;
-  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+  a skos:Concept;
+  dct:creator <https://orcid.org/0000-0002-3380-3470>;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists skos:prefLabel "reactive trace gas remote sensing controlled lists"@en;
+ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists a skos:Concept;
+  skos:prefLabel "reactive trace gas remote sensing controlled lists"@en;
   skos:broader ACTRIS_ctrl_lists:usemetadata;
-  dct:creator <https://orcid.org/0000-0002-3380-3470> .
+  dct:creator <https://orcid.org/0000-0002-3380-3470>;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:level a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:aggregate, ACTRIS_ctrl_lists:application, ACTRIS_ctrl_lists:attribute,
+    ACTRIS_ctrl_lists:attributeType, ACTRIS_ctrl_lists:collection, ACTRIS_ctrl_lists:collectionHardware,
+    ACTRIS_ctrl_lists:collectionSession, ACTRIS_ctrl_lists:coverage, ACTRIS_ctrl_lists:dataset,
+    ACTRIS_ctrl_lists:dimensionGroup, ACTRIS_ctrl_lists:document, ACTRIS_ctrl_lists:feature,
+    ACTRIS_ctrl_lists:featureType, ACTRIS_ctrl_lists:fieldSession, ACTRIS_ctrl_lists:initiative,
+    ACTRIS_ctrl_lists:metadata, ACTRIS_ctrl_lists:model, ACTRIS_ctrl_lists:nonGeographicDataset,
+    ACTRIS_ctrl_lists:product, ACTRIS_ctrl_lists:propertyType, ACTRIS_ctrl_lists:repository,
+    ACTRIS_ctrl_lists:sample, ACTRIS_ctrl_lists:series, ACTRIS_ctrl_lists:service, ACTRIS_ctrl_lists:software,
+    ACTRIS_ctrl_lists:tile;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:aggregate a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:application a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:attribute a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:attributeType a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:collection a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:collectionHardware a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:collectionSession a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:coverage a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:dataset a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:dimensionGroup a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:document a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:feature a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:featureType a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:fieldSession a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:initiative a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:metadata a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:model a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:nonGeographicDataset a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:product a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:propertyType a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:repository a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:sample a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:series a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:service a skos:Concept;
   skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
@@ -1608,10 +1707,42 @@ ACTRIS_ctrl_lists:WMON2OX2006A a skos:Concept;
   skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
 ACTRIS_ctrl_lists:usemetadata a skos:Concept;
-  skos:narrower ACTRIS_ctrl_lists:simulationchambercontrolledlists, ACTRIS_ctrl_lists:aerosolinsitucontrolledlists,
-    ACTRIS_ctrl_lists:cloudinsitucontrolledlists, ACTRIS_ctrl_lists:reactivetracegasinsitucontrolledlists,
-    ACTRIS_ctrl_lists:aerosolremotesensingcontrolledlists, ACTRIS_ctrl_lists:cloudremotesensingcontrolledlists,
-    ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists;
+  skos:narrower ACTRIS_ctrl_lists:insitucontrolledlists, ACTRIS_ctrl_lists:simulationchambercontrolledlists,
+    ACTRIS_ctrl_lists:aerosolinsitucontrolledlists, ACTRIS_ctrl_lists:cloudinsitucontrolledlists,
+    ACTRIS_ctrl_lists:reactivetracegasinsitucontrolledlists, ACTRIS_ctrl_lists:aerosolremotesensingcontrolledlists,
+    ACTRIS_ctrl_lists:cloudremotesensingcontrolledlists, ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:insitucontrolledlists a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:qualitycontrolflags;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:qualitycontrolflags a skos:Concept;
+  skos:narrower ACTRIS_ctrl_lists:000, ACTRIS_ctrl_lists:111, ACTRIS_ctrl_lists:147,
+    ACTRIS_ctrl_lists:459, ACTRIS_ctrl_lists:460;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:000 a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:111 a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:147 a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:459 a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:460 a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:470 a skos:Concept;
+  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
+  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
+
+ACTRIS_ctrl_lists:471 a skos:Concept;
   skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
   skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
@@ -1907,74 +2038,10 @@ ACTRIS_ctrl_lists:GHKcoefficientscheck a skos:Concept;
 ACTRIS_ctrl_lists:checkifprocessedbyCARSapprovedlidarconfiguration a skos:Concept;
   skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
 
-ACTRIS_ctrl_lists:cloudremotesensingcontrolledlists a skos:Concept;
-  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:reactivetracegasremotesensingcontrolledlists a skos:Concept;
-  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:level skos:narrower ACTRIS_ctrl_lists:aggregate, ACTRIS_ctrl_lists:application,
-    ACTRIS_ctrl_lists:attribute, ACTRIS_ctrl_lists:attributeType, ACTRIS_ctrl_lists:collection,
-    ACTRIS_ctrl_lists:collectionHardware, ACTRIS_ctrl_lists:collectionSession, ACTRIS_ctrl_lists:coverage,
-    ACTRIS_ctrl_lists:dataset, ACTRIS_ctrl_lists:dimensionGroup, ACTRIS_ctrl_lists:document,
-    ACTRIS_ctrl_lists:feature, ACTRIS_ctrl_lists:featureType, ACTRIS_ctrl_lists:fieldSession,
-    ACTRIS_ctrl_lists:initiative, ACTRIS_ctrl_lists:metadata, ACTRIS_ctrl_lists:model,
-    ACTRIS_ctrl_lists:nonGeographicDataset, ACTRIS_ctrl_lists:product, ACTRIS_ctrl_lists:propertyType,
-    ACTRIS_ctrl_lists:repository, ACTRIS_ctrl_lists:sample, ACTRIS_ctrl_lists:series,
-    ACTRIS_ctrl_lists:service, ACTRIS_ctrl_lists:software, ACTRIS_ctrl_lists:tile;
-  skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/>;
-  skos:topConceptOf <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:aggregate skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:application skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:attribute skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:attributeType skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:collection skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:collectionHardware skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:collectionSession skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:coverage skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:dataset skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:dimensionGroup skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:document skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:feature skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:featureType skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:fieldSession skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:initiative skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:metadata skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:model skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:nonGeographicDataset skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:product skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:propertyType skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:repository skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:sample skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
-ACTRIS_ctrl_lists:series skos:inScheme <https://dev-voc.actris.nilu.no/actris_controlled_lists/> .
-
 <https://dev-voc.actris.nilu.no/actris_controlled_lists/> a skos:ConceptScheme;
   skos:hasTopConcept ACTRIS_ctrl_lists:level, ACTRIS_ctrl_lists:userroles, ACTRIS_ctrl_lists:identifier,
     ACTRIS_ctrl_lists:framework, ACTRIS_ctrl_lists:Glossary, ACTRIS_ctrl_lists:calibrationscale,
-    ACTRIS_ctrl_lists:usemetadata .
+    ACTRIS_ctrl_lists:usemetadata, ACTRIS_ctrl_lists:470, ACTRIS_ctrl_lists:471 .
 
 iop:hasObjectOfInterest a owl:ObjectProperty;
   rdfs:label "Object Of Interest"@en .
